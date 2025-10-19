@@ -1,0 +1,13 @@
+# Cloudflare Workers Local Development Environment Variables
+# Copy this file to .dev.vars and fill in your actual values
+# .dev.vars is gitignored and used by wrangler dev
+
+# Database connection string
+# If using Hyperdrive, you can leave this commented
+DATABASE_URL=postgresql://user:password@localhost:5432/database_name
+
+# Optional: OpenAI API key for AI features
+# OPENAI_API_KEY=sk-...
+
+# Optional: Anthropic API key for AI features  
+# ANTHROPIC_API_KEY=sk-ant-...
